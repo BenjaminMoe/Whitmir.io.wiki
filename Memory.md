@@ -22,7 +22,7 @@ The ```this.MEM.tiny``` stores a reference to the single instance of TinyMCE ric
 The config object stores the references to the books in Google Drive, and their category to be rendered in the sidebar. The structure is given by the code snippet below. 
 
 ```
-{
+this.MEM.config = {
     id : "1_uLId9FW3iFVaV5zLr2tmnRv4j7On5Lz",
     unsorted : [ List of Books ],
     categories : {
